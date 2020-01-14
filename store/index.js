@@ -1,9 +1,13 @@
 export const state = () => ({
-  sidebar: false
+  sidebar: false,
+  user: []
 })
 
 export const mutations = {
   toggleSidebar (state) {
     state.sidebar = !state.sidebar
+  },
+  setUser (state) {
+    state.user = state
   }
 }
