@@ -9,8 +9,9 @@ use App\Models\User;
 class UserController extends Controller{
     public function getAllUsers(){
 
-        $user = User::all();
-        dd($user->id);
+        $user = Post::all();
+
+        dd($user);
         return "hello";
     }
 }
