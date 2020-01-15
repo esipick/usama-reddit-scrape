@@ -12,7 +12,6 @@
 */
 
 $router->get('/',function (){
-    $user = \App\Models\User::all();
-    dd($user);
+    echo 'welcome';
 });
 $router->get('/getAllUsers', 'UserController@getAllUsers');
