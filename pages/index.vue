@@ -12,6 +12,7 @@
                     <td >{{ props.item.headline }}</td>
                     <td >{{ props.item.content }}</td>
                     <td >{{ props.item.user.username }}</td>
+                    <td >{{ props.item.created_at }}</td>
 
                 </template>
             </v-data-table>
@@ -30,7 +31,7 @@
           {
             text: 'ID.',
             align: 'left',
-            sortable: false,
+            sortable: true,
             value: 'rid'
           },
           { text: 'Headline',
@@ -42,6 +43,8 @@
             align: 'left'
           },
           { text: 'User Name', value: 'user.username', align: 'left'
+          }, {
+            text: 'Created At', value: 'created_at'
           }
         ]
       }

@@ -6,6 +6,7 @@ use App\Models\Post;
 use Illuminate\Console\Command;
 use App\Models\User;
 use App\Libraries\RedditClient;
+use Illuminate\Support\Facades\Log;
 
 class ParseReddit extends Command
 {
@@ -75,11 +76,10 @@ class ParseReddit extends Command
                 $content = $post['data']['selftext'];
                 $user_id = $user->id;
                 $rid = $post['data']['id'];
-
                 $savedPost = Post::where('rid',$rid)->first();
                 if ($savedPost == null) {
                     Post::create([
-                        'title' => $title,
+                        'headline' => $title,
                         'content'   => $content,
                         'user_id' => $user_id,
                         'rid' => $rid
@@ -91,7 +91,7 @@ class ParseReddit extends Command
                     break;
                 }
             }
-        } while(count($posts) > 0 && IsNewPostsPending);
+        } while(count($posts) > 0 && $IsNewPostsPending);
 
 
 

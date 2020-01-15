@@ -13,6 +13,9 @@
       <excludeFolder url="file://$MODULE_DIR$/api/vendor/dragonmantank/cron-expression" />
       <excludeFolder url="file://$MODULE_DIR$/api/vendor/egulias/email-validator" />
       <excludeFolder url="file://$MODULE_DIR$/api/vendor/fzaninotto/faker" />
+      <excludeFolder url="file://$MODULE_DIR$/api/vendor/guzzlehttp/guzzle" />
+      <excludeFolder url="file://$MODULE_DIR$/api/vendor/guzzlehttp/promises" />
+      <excludeFolder url="file://$MODULE_DIR$/api/vendor/guzzlehttp/psr7" />
       <excludeFolder url="file://$MODULE_DIR$/api/vendor/hamcrest/hamcrest-php" />
       <excludeFolder url="file://$MODULE_DIR$/api/vendor/illuminate/auth" />
       <excludeFolder url="file://$MODULE_DIR$/api/vendor/illuminate/broadcasting" />
@@ -60,8 +63,10 @@
       <excludeFolder url="file://$MODULE_DIR$/api/vendor/phpunit/php-token-stream" />
       <excludeFolder url="file://$MODULE_DIR$/api/vendor/phpunit/phpunit" />
       <excludeFolder url="file://$MODULE_DIR$/api/vendor/psr/container" />
+      <excludeFolder url="file://$MODULE_DIR$/api/vendor/psr/http-message" />
       <excludeFolder url="file://$MODULE_DIR$/api/vendor/psr/log" />
       <excludeFolder url="file://$MODULE_DIR$/api/vendor/psr/simple-cache" />
+      <excludeFolder url="file://$MODULE_DIR$/api/vendor/ralouphie/getallheaders" />
       <excludeFolder url="file://$MODULE_DIR$/api/vendor/sebastian/code-unit-reverse-lookup" />
       <excludeFolder url="file://$MODULE_DIR$/api/vendor/sebastian/comparator" />
       <excludeFolder url="file://$MODULE_DIR$/api/vendor/sebastian/diff" />

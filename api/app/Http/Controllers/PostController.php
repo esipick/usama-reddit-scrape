@@ -18,7 +18,7 @@ class PostController extends Controller
      * @return \Illuminate\Http\JsonResponse
      */
     public function getAll(){
-        $posts = Post::with('user')->get();
+        $posts = Post::with('user')->orderBy('created_at', 'desc')->get();
         return response()->json($posts, Response::HTTP_OK);
     }
 
