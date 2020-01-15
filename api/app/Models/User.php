@@ -33,4 +33,11 @@ class User extends Model implements AuthenticatableContract, AuthorizableContrac
     public function posts(){
         return $this->hasMany(Post::class);
     }
+
+    public static function findOrCreate($username)
+    {
+        $real = static::where('username', $username)->first();
+        return $real ?: new static;
+    }
+
 }
