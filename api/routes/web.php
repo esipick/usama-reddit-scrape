@@ -11,7 +11,18 @@
 |
 */
 
-$router->get('/',function (){
-    echo 'welcome';
+
+//UserController Routes
+
+$router->group(['prefix' => 'users'], function () use ($router){
+    $router->get('getAll', 'UserController@getAll');
+    $router->get('getBy/{key}/{value}', 'UserController@getBy');
+    $router->get('getPosts/{id}', 'UserController@getPosts');
 });
-$router->get('/getAllUsers', 'UserController@getAllUsers');
+
+
+//PostController Routes
+$router->group(['prefix' => 'posts'], function () use ($router) {
+   $router->get('getAll', 'PostController@getAll');
+   $router->get('getBy/{key}/{value}', 'PostController@getBy');
+});

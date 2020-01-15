@@ -10,6 +10,7 @@ use Laravel\Lumen\Auth\Authorizable;
 
 class User extends Model implements AuthenticatableContract, AuthorizableContract
 {
+    protected $table = 'user';
     use Authenticatable, Authorizable;
     /**
      * The attributes that are mass assignable.
@@ -17,7 +18,7 @@ class User extends Model implements AuthenticatableContract, AuthorizableContrac
      * @var array
      */
     protected $fillable = [
-        'name', 'email',
+        'username', 'guid',
     ];
 
     /**
@@ -25,9 +26,7 @@ class User extends Model implements AuthenticatableContract, AuthorizableContrac
      *
      * @var array
      */
-    protected $hidden = [
-        'password',
-    ];
+
 
 
     public function posts(){
