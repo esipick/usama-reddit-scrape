@@ -25,4 +25,5 @@ $router->group(['prefix' => 'users'], function () use ($router){
 $router->group(['prefix' => 'posts'], function () use ($router) {
    $router->get('getAll', 'PostController@getAll');
    $router->get('getBy/{key}/{value}', 'PostController@getBy');
+   $router->delete('delete/{id}', 'PostController@delete');
 });

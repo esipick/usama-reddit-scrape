@@ -37,4 +37,19 @@ class PostController extends Controller
             return \response()->json(['error' => 'Not Authorized'], Response::HTTP_FORBIDDEN);
         }
     }
+
+    /**
+     * @param $id
+     * @return \Illuminate\Http\JsonResponse|null
+     */
+    public function delete($id)
+    {
+        $post = Post::find($id);
+        if (!empty($post)){
+            $post->delete();
+            return \response()->json(['status' => 'Success'], Response::HTTP_OK);
+        } else {
+            return \response()->json(['error' => 'Not Found'], Response::HTTP_NOT_FOUND);
+        }
+    }
 }

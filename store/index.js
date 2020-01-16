@@ -9,7 +9,7 @@ const createStore = () => {
   return new Vuex.Store({
     state: {
       posts: [],
-      base_url: 'http://redditapi.esipick.com'
+      base_url: 'http://redditapi.esipick.com' // Set your url here
     },
     actions: {
       loadPosts: function ({ commit, state }) {
@@ -18,11 +18,24 @@ const createStore = () => {
           .then(posts => {
             commit('SET_POSTS', posts)
           })
+      },
+      deletePost: function ({ commit, state }, payload) {
+        axios.delete(state.base_url + '/posts/delete/' + payload.id)
+          .then(resp => {
+            console.log(resp)
+            commit('DELETE_POST', payload)
+          }).catch(error => {
+            console.log(error)
+          })
       }
     },
     mutations: {
       SET_POSTS (state, posts) {
         state.posts = posts
+      },
+      DELETE_POST (state, post) {
+        const index = state.posts.map(item => item.id).indexOf(post.id)
+        state.posts.splice(index, 1)
       }
     },
     getters: {
