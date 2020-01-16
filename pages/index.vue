@@ -18,6 +18,11 @@
             </v-data-table>
 
         </v-flex>
+        <v-flex>
+            <v-btn color="secondary" @click="$store.dispatch('loadPosts')">Refresh Table</v-btn>
+            <v-btn color="primary" href="/">Table</v-btn>
+            <v-btn color="error" href="/about">About</v-btn>
+        </v-flex>
     </v-layout>
 </template>
 <script>

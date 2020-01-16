@@ -9,7 +9,7 @@ const createStore = () => {
   return new Vuex.Store({
     state: {
       posts: [],
-      base_url: 'http://reddit.localhost.com'
+      base_url: 'http://redditapi.esipick.com'
     },
     actions: {
       loadPosts: function ({ commit, state }) {
